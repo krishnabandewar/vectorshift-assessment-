@@ -1,0 +1,19 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+backend/*.pyc
+
+# Build artifacts
+frontend/build/
+
+# macOS
+.DS_Store
+
+# Windows reserved device files (causes git issues)
+nul
+frontend/nul
+
+# Environment files
+.env
+.env.local
+.env.production

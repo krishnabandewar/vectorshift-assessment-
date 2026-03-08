@@ -1,0 +1,100 @@
+/* index.css — VectorShift Pipeline Builder — Global Styles */
+
+/* ── Google Fonts import ─────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ── Reset & base ────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #0a0b14;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── ReactFlow canvas background ─────────────────────────────────────────── */
+.react-flow__renderer {
+  background: #0a0b14;
+}
+
+/* ── ReactFlow edge styling ───────────────────────────────────────────────── */
+.react-flow__edge-path {
+  stroke: #6C63FF;
+  stroke-width: 1.5;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #a78bfa;
+  stroke-width: 2;
+}
+
+/* Connection line while dragging */
+.react-flow__connection-path {
+  stroke: #6C63FF99;
+  stroke-width: 1.5;
+  stroke-dasharray: 5;
+}
+
+/* ── Controls panel (zoom buttons) ───────────────────────────────────────── */
+.react-flow__controls-button {
+  background: #1a1d2e !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #94a3b8 !important;
+}
+.react-flow__controls-button:hover {
+  background: #252840 !important;
+  color: #e2e8f0 !important;
+}
+.react-flow__controls-button svg {
+  fill: currentColor !important;
+}
+
+/* ── Selection box ───────────────────────────────────────────────────────── */
+.react-flow__selection {
+  background: rgba(108, 99, 255, 0.06);
+  border: 1px solid #6C63FF88;
+}
+
+/* ── Node selection ring ─────────────────────────────────────────────────── */
+.react-flow__node.selected > div {
+  outline: none;
+}
+
+/* ── Scrollbars (webkit) ─────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* ── Input / textarea focus rings (global fallback) ──────────────────────── */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+}
+
+/* ── MiniMap ─────────────────────────────────────────────────────────────── */
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+}
